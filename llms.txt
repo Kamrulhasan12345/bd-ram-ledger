@@ -1,0 +1,16 @@
+# BD RAM Ledger
+
+> Daily-crawled desktop RAM (DDR4/DDR5) prices and stock from 16 Bangladeshi PC shops. Prices in BDT. Crawl starts daily at 03:30 Bangladesh time (UTC+6); publishing follows when the slowest shop finishes.
+
+Built 2026-12-02T15:09:18+00:00. Newest prices read 2026-12-02 (Bangladesh date).
+
+The interactive page renders from JavaScript; read the files below instead. Start with index.md (~3 KB); listings.csv is ~759 KB, data.json ~2,956 KB.
+
+## Data
+- [Summary in Markdown](https://kamrulhasan12345.github.io/bd-ram-ledger/index.md): cheapest in-stock kit per DDR gen and size, price moves
+- [Listings CSV](https://kamrulhasan12345.github.io/bd-ram-ledger/listings.csv): every product page read, with price, stock, DDR gen, kit size, speed, and a suspicious_low flag
+- [Series CSV](https://kamrulhasan12345.github.io/bd-ram-ledger/series.csv): best and median in-stock price per DDR gen x kit size per crawl day
+- [Full data JSON](https://kamrulhasan12345.github.io/bd-ram-ledger/data.json): everything the page shows (products, shop coverage, price history, crawl failures)
+
+## Optional
+- [Interactive page](https://kamrulhasan12345.github.io/bd-ram-ledger/): tabs are URL fragments (#overview, #trends, #compare, #listings, #query, #crawl, #about)
