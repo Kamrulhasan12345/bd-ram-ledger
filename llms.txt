@@ -2,9 +2,9 @@
 
 > Daily-crawled desktop RAM (DDR4/DDR5) prices and stock from 16 Bangladeshi PC shops. Prices in BDT. Crawl starts daily at 03:30 Bangladesh time (UTC+6); publishing follows when the slowest shop finishes.
 
-Built 2026-12-03T19:03:49+00:00. Newest prices read 2026-12-03 (Bangladesh date).
+Built 2026-12-04T02:16:45+00:00. Newest prices read 2026-12-04 (Bangladesh date).
 
-The interactive page renders from JavaScript; read the files below instead. Start with index.md (~5 KB); listings.csv is ~891 KB, data.json ~3,521 KB.
+The interactive page renders from JavaScript; read the files below instead. Start with index.md (~5 KB); listings.csv is ~892 KB, data.json ~3,589 KB.
 
 ## Data
 - [Summary in Markdown](https://kamrulhasan12345.github.io/bd-ram-ledger/index.md): cheapest in-stock kit per DDR gen and size, price moves
