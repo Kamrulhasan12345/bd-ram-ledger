@@ -1,6 +1,6 @@
 # BD RAM Ledger
 
-Desktop RAM prices across 16 Bangladeshi PC shops. Generated 2026-12-04T02:16:45+00:00 UTC. Newest prices read 2026-12-04 (Bangladesh date). Prices in BDT.
+Desktop RAM prices across 16 Bangladeshi PC shops. Generated 2026-12-05T02:16:44+00:00 UTC. Newest prices read 2026-12-05 (Bangladesh date). Prices in BDT.
 
 Machine-readable: [data.json](data.json), [listings.csv](listings.csv) (every product page read), [series.csv](series.csv) (best/median price per DDR gen x kit size per crawl day). Interactive page: [index.html](index.html).
 
@@ -22,7 +22,7 @@ A price counts only if the listing is in stock, has a price, and is not under 60
 | Kit | Best BDT | BDT/GB | Shop | Product | In-stock listings | URL |
 |---|---|---|---|---|---|---|
 | 4GB | 2,500 | 625 | skyland | Adata 4 GB DDR4 2666 BUS Desktop Ram | 21 | https://www.skyland.com.bd/adata-4-gb-ddr4-2666-bus-desktop-ram |
-| 8GB | 5,000 | 625 | binarylogic | Corsair VENGEANCE RGB RS 8GB DDR4 3600MHz C18 RAM | 363 | https://www.binarylogic.com.bd/corsair-vengeance-rgb-rs-8gb-ddr4-dram-3600mhz-c18-ram |
+| 8GB | 5,000 | 625 | binarylogic | Corsair VENGEANCE RGB RS 8GB DDR4 3600MHz C18 RAM | 362 | https://www.binarylogic.com.bd/corsair-vengeance-rgb-rs-8gb-ddr4-dram-3600mhz-c18-ram |
 | 12GB | 10,800 | 900 | binarylogic | G.Skill Trident Z Royal 3200MHz 16x2GB DDR4-CL16-18-18-38 1.35V Desktop ram | 1 | https://www.binarylogic.com.bd/gskill-trident-z-royal-3200mhz-16gb-ram |
 | 16GB | 10,500 | 656 | pchouse | Crucial 16GB DDR4 2666MHz U-DIMM Desktop RAM | 221 | https://www.pchouse.com.bd/crucial-16gb-ddr4-2666mhz-desktop-ram |
 | 32GB | 30,000 | 938 | potaka | Corsair Vengeance RGB PRO SL 32GB (2x16GB) 3200MHz DDR4 Desktop RAM | 11 | https://potakait.com/corsair-vengeance-rgb-pro-sl-32gb-3200mhz-desktop-ram |
@@ -30,34 +30,22 @@ A price counts only if the listing is in stock, has a price, and is not under 60
 
 ## Biggest price drops since the previous crawl day
 
-- PNY XLR8 8GB RGB DDR4 3200MHZ DESKTOP RAM (WHITE ) (techland): 8,500 -> 7,500
-- Netac Basic SO 8GB DDR4L 3200MHz Laptop RAM (techland): 7,600 -> 7,000
-- AITC Kingsman Innovator 16GB DDR4 3200MHz (Black) Desktop RAM (selltech): 13,400 -> 12,500
-- PNY XLR8 GAMING 8GB DDR4 3200MHz DESKTOP RAM (techland): 7,500 -> 6,999
-- PNY XLR8 GAMING 16GB DDR4 3200MHz DESKTOP RAM (techland): 14,999 -> 13,999
-- V-Color Manta XFinity RGB 8GB DDR5 6000MHz CL36 Desktop RAM (startech): 18,500 -> 17,499
-- AITC Kingsman INNOVATOR DDR4 16GB 3200MHz Gaming Desktop RAM (techland): 13,499 -> 12,999
-- TEAM T-FORCE VULCAN Z (Grey) 8GB 3200MHz DDR4 Gaming RAM (techland): 8,400 -> 8,199
-- V-Color Manta XSky RGB 16GB DDR5 6000MHz CL36 Desktop RAM (startech): 31,599 -> 30,999
-- APACER NOX 16GB 3200MHZ DDR4 RGB AURA2 WHITE RAM (techland): 16,300 -> 15,999
-- OSCOO R500 RGB 16GB DDR5 6000MHz HeatSink Desktop RAM (ultratech): 29,500 -> 29,000
-- AITC Kingsman Innovator 16GB DDR4 3200MHz Desktop RAM (Black) (techland): 13,200 -> 12,999
+_none_
 
 ## Biggest price rises since the previous crawl day
 
-- Kingston FURY Beast 16GB 3200MHz DDR4 Desktop RAM (startech): 15,900 -> 16,500
+- TEAM T-FORCE DELTA RGB 32GB DDR5 6000MHz Gaming Desktop RAM (skyland): 71,499 -> 89,000
+- Kingston FURY Beast 32GB DDR5 6000MHz CL30 RGB Desktop RAM (skyland): 79,999 -> 90,000
+- G.Skill Trident Z NEO RGB 16GB DDR4 3600MHz Gaming Desktop RAM (skyland): 16,899 -> 19,000
 
 ## Back in stock since the previous crawl day
 
-- ADATA XPG Gammix D30 8GB DDR4 3200MHz Red Edition Heatsink Gaming Desktop RAM (pcbstore): 8,300
+_none_
 
 ## New listings since the previous crawl day
 
-- V-Color Manta XSky RGB 16GB DDR5 6000MHz CL36 Desktop RAM (potaka): 34,500
-- V-Color Manta XSky RGB 16GB DDR5 6000MHz CL30 Desktop RAM (potaka): 34,000
-- V-Color Manta XSky RGB 16GB DDR5 6000MHz CL28 Desktop RAM (potaka): 36,000
-- V-Color Manta XFinity RGB 8GB DDR5 6000MHz CL36 Desktop RAM (potaka): 18,999
-- V-Color Manta XFinity RGB 8GB DDR5 6000MHz CL30 Desktop RAM (potaka): 18,999
-- V-Color Manta XFinity RGB 32GB DDR5 6000MHz CL30 Desktop RAM (potaka): 72,500
-- Adata 16 GB DDR4 2666 BUS Desktop Ram (skyland): 11,000
-- KING BANK KRXB RAM DDR5  16GB (pcbstore): 30,000
+- G.Skill Ripjaws V 8GB DDR4 3200 MHz Desktop RAM (skyland): 16,399
+- G.Skill Aegis 5 16GB 5200MHz DDR5 Desktop Ram (skyland): 30,800
+- G.Skill Aegis 5 16GB 5600MHz DDR5 Desktop Ram (skyland): 31,399
+- None (skyland): n/a
+- None (skyland): n/a
