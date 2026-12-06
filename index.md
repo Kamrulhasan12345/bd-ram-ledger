@@ -1,6 +1,6 @@
 # BD RAM Ledger
 
-Desktop RAM prices across 16 Bangladeshi PC shops. Generated 2026-12-05T02:16:44+00:00 UTC. Newest prices read 2026-12-05 (Bangladesh date). Prices in BDT.
+Desktop RAM prices across 16 Bangladeshi PC shops. Generated 2026-12-06T02:18:28+00:00 UTC. Newest prices read 2026-12-06 (Bangladesh date). Prices in BDT.
 
 Machine-readable: [data.json](data.json), [listings.csv](listings.csv) (every product page read), [series.csv](series.csv) (best/median price per DDR gen x kit size per crawl day). Interactive page: [index.html](index.html).
 
@@ -10,7 +10,7 @@ A price counts only if the listing is in stock, has a price, and is not under 60
 
 | Kit | Best BDT | BDT/GB | Shop | Product | In-stock listings | URL |
 |---|---|---|---|---|---|---|
-| 8GB | 15,999 | 2,000 | startech | Huadisk 8GB DDR5 5600MHz Desktop RAM | 91 | https://www.startech.com.bd/huadisk-8gb-ddr5-5600mhz-ram |
+| 8GB | 15,999 | 2,000 | startech | Huadisk 8GB DDR5 5600MHz Desktop RAM | 90 | https://www.startech.com.bd/huadisk-8gb-ddr5-5600mhz-ram |
 | 16GB | 25,000 | 1,562 | binarylogic | CORSAIR VENGEANCE RGB 16GB (1x16GB) DDR5 DRAM 6000MHz C36 RAM Memory Kit Black | 329 | https://www.binarylogic.com.bd/corsair-vengeance-rgb-16gb-1x16gb-ddr5-dram-6000mhz-c36-ram-kit-black |
 | 24GB | 61,000 | 2,542 | ultratech | G.SKILL Trident Z5 RGB 24GB 7200Mhz CL36 DDR5 RAM | 5 | https://www.ultratech.com.bd/gskill-trident-z5-rgb-24gb-7200mhz-cl36-ddr5-ram |
 | 32GB | 48,900 | 1,528 | pqs | OCPC PISTA 32GB RGB DDR5 CL40 4800MHz Desktop RAM with Heatsink | 81 | https://www.pqs.com.bd/ocpc-pista-rgb-desktop-ram |
@@ -30,13 +30,13 @@ A price counts only if the listing is in stock, has a price, and is not under 60
 
 ## Biggest price drops since the previous crawl day
 
-_none_
+- OCPC X3 RGB 8GB DDR4 3200MHZ DESKTOP RAM (BLACK) (techland): 8,699 -> 8,500
+- AITC Kingsman Innovator 16GB DDR4 3200MHz Desktop RAM Black (startech): 13,200 -> 12,990
+- OCPC X3 RGB 16GB DDR4 3200MHZ DESKTOP RAM (WHITE) (techland): 16,300 -> 16,200
 
 ## Biggest price rises since the previous crawl day
 
-- TEAM T-FORCE DELTA RGB 32GB DDR5 6000MHz Gaming Desktop RAM (skyland): 71,499 -> 89,000
-- Kingston FURY Beast 32GB DDR5 6000MHz CL30 RGB Desktop RAM (skyland): 79,999 -> 90,000
-- G.Skill Trident Z NEO RGB 16GB DDR4 3600MHz Gaming Desktop RAM (skyland): 16,899 -> 19,000
+- Corsair Vengeance 8GB DDR5 6000MHz Gray Heatsink Desktop RAM (skyland): 19,900 -> 20,500
 
 ## Back in stock since the previous crawl day
 
@@ -44,8 +44,5 @@ _none_
 
 ## New listings since the previous crawl day
 
-- G.Skill Ripjaws V 8GB DDR4 3200 MHz Desktop RAM (skyland): 16,399
-- G.Skill Aegis 5 16GB 5200MHz DDR5 Desktop Ram (skyland): 30,800
-- G.Skill Aegis 5 16GB 5600MHz DDR5 Desktop Ram (skyland): 31,399
-- None (skyland): n/a
-- None (skyland): n/a
+- OCPC VS 8GB DDR3 1600MHz CL11 Desktop RAM (potaka): n/a
+- OCPC VOLARE 32GB (16GBx2) DDR5 6000MHz CL40 Desktop RAM Black (potaka): n/a
